@@ -1,0 +1,1 @@
+$git clone https://github.com/Juvla/shanebot-nuke.wiki.git
